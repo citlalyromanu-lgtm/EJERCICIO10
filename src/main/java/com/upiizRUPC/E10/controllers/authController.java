@@ -1,4 +1,4 @@
-package com.upiizPJR.E10.controllers;
+package com.upiizRUPC.E10.controllers;
 
 
 import org.springframework.stereotype.Controller;

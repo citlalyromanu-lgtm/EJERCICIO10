@@ -1,4 +1,4 @@
-package com.upiizPJR.E10;
+package com.upiizRUPC.E10;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

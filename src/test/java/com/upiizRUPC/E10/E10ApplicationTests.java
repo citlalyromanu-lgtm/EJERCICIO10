@@ -1,4 +1,4 @@
-package com.upiizPJR.E10;
+package com.upiizRUPC.E10;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
